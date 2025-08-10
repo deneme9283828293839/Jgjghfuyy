@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Totally Legit Money Transfer (Not)</title>
+    <style>
+        body {
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            background-color: #f0e6ff;
+            color: #330066;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .container {
+            background-color: #ffebf3;
+            border: 5px dashed #ff66b3;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 0 15px #cc99ff;
+        }
+        h1 {
+            color: #ff0066;
+            text-shadow: 2px 2px 0 #ffcc00;
+            text-align: center;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input {
+            width: 100%;
+            padding: 8px;
+            border: 3px solid #66ff66;
+            border-radius: 10px;
+            background-color: #ffffcc;
+        }
+        button {
+            background-color: #ff5050;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            font-size: 18px;
+            border-radius: 50px;
+            cursor: pointer;
+            width: 100%;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .disclaimer {
+            font-size: 10px;
+            color: #ff0000;
+            text-align: center;
+            margin-top: 20px;
+        }
+        .card-preview {
+            background: linear-gradient(135deg, #ff9999, #ffcc00);
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 20px;
+            text-align: center;
+            font-family: monospace;
+        }
+        .flashing {
+            animation: blink 1s step-start infinite;
+        }
+        @keyframes blink {
+            50% { opacity: 0.3; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>⚡ ILLEGAL MONEY LAUNDER 9000 ⚡</h1>
+        <p style="text-align: center;">~ Totally Real Underground Payment System ~</p>
+        
+        <div class="card-preview">
+            <h3>CREDIT CARD PREVIEW (WOW!)</h3>
+            <p>Card: <span class="flashing">4929 4231 8374 6618</span></p>
+            <p>Exp: 07/28 | CVV: 539</p>
+            <p>Name: JOHN M. DOE</p>
+            <p>ZIP: 90210 (Beverly Hills LOL)</p>
+        </div>
+        
+        <div class="form-group">
+            <label for="amount">Amount to Hack Transfer:</label>
+            <input type="text" id="amount" value="$950.00 (ILLEGAL AMOUNT)" readonly>
+        </div>
+        
+        <div class="form-group">
+            <label for="target">Victim's Card Number:</label>
+            <input type="text" id="target" placeholder="0000 0000 0000 0000">
+        </div>
+        
+        <div class="form-group">
+            <label for="memo">Crime Description:</label>
+            <input type="text" id="memo" placeholder="e.g. 'Money laundering for pizza'">
+        </div>
+        
+        <button onclick="processPayment()">ACTIVATE ILLEGAL TRANSFER (DO NOT PRESS)</button>
+        
+        <div class="disclaimer">
+            WARNING: This is 100% fake and for entertainment purposes only. 
+            No actual financial transactions occur. Any resemblance to real payment systems is purely coincidental.
+            FBI surveillance joke activated.
+        </div>
+    </div>
+
+    <script>
+        function processPayment() {
+            const sounds = [
+                'https://www.myinstants.com/media/sounds/mixkit-arcade-game-jump-coin-216.mp3',
+                'https://www.myinstants.com/media/sounds/vine-boom.mp3',
+                'https://www.myinstants.com/media/sounds/mixkit-unlock-game-notification-253.mp3'
+            ];
+            
+            const randomSound = sounds[Math.floor(Math.random() * sounds.length)];
+            const audio = new Audio(randomSound);
+            audio.play();
+            
+            alert('🚨 ILLEGAL TRANSFER SUCCESSFUL! 🚨\n\n$950.00 has been TOTALLY stolen from JOHN DOE!\n\n(Just kidding, this is fake and nothing happened)\n\nYour IP has been reported to the Cyber Police (not really)');
+            
+            // Create ridiculous "hacking" effect
+            document.body.style.animation = "rainbow 1s infinite";
+            setTimeout(() => {
+                document.body.style.animation = "";
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
